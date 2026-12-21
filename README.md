@@ -2,7 +2,7 @@
 
 <img src="docs/logo.png" width="120" alt="Sotstech Python Editor logo">
 
-# 🧠 Sotstech AI Python Editor
+# 🧠 Sotstech AI Python Editor 🧠
 
 ### An AI-powered, chat-driven desktop Python code editor *v2.91.05*
 
