@@ -1,2 +1,2 @@
 # Sotstech Python Editor'ü .exe Yapma Rehberi (güncel)
--- gerek yok 
+-- gerek yok direk kodu yükle ve çalıştır
